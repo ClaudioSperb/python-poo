@@ -35,7 +35,7 @@ class Professor(Pessoa):
         print(f'O professor {self.nome} começou a dar aula')
 
     def estudar(self):
-        print(f'{self.nome} é especilsta em {self.especialidade} no {self.nivel}')
+        print(f'{self.nome} é especialsta em {self.especialidade} no {self.nivel}')
 
 
 class Funcionario(Pessoa):
