@@ -3,11 +3,13 @@ from rich import print, inspect
 
 def main():
     d = Diario()
-    d.escrever('Testando a lista')
-    d.escrever('Teste 2')
-    d.escrever('Teste 3')
+    d.escrever('Amo minha esposa Josiane')
+    d.escrever('Amo minha filha Briana')
+    d.escrever('Deus é bom o tempo todo')
 
-    inspect(d, methods=True, private=True)
+    d.ler(5465684)
+
+    #inspect(d, methods=True, private=True)
 
 
 if __name__ == '__main__':
