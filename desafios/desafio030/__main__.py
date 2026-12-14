@@ -4,7 +4,8 @@ from rich import print,inspect
 
 def main():
     c = Credencial('Claudio')
-    inspect(c)
+    inspect(c, private=True, methods=True)
+
 
 if __name__ == '__main__':
     main()
