@@ -3,8 +3,10 @@ from rich import print,inspect
 
 
 def main():
-    c = Credencial('Claudio')
+    c = Credencial('Bri')
     inspect(c, private=True, methods=True)
+
+    c.validar_senha('Bri')
 
 
 if __name__ == '__main__':
