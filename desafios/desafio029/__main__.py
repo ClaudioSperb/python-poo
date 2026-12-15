@@ -7,7 +7,7 @@ def main():
     d.escrever('Amo minha filha Briana')
     d.escrever('Deus é bom o tempo todo')
 
-    d.ler(5465684)
+    d.ler(123)
 
     #inspect(d, methods=True, private=True)
 
