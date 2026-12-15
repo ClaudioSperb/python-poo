@@ -1,4 +1,14 @@
 class Termostato:
+
+    """
+    Classe que simula um termostato
+
+    Recebe um valor validável
+    Valor tem que estar entre 16 e 30 graus
+    em intervalos de 0.5
+
+    """
+
     def __init__(self):
         self.__temperatura = 24
 
