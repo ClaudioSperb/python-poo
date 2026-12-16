@@ -7,9 +7,14 @@ def main():
     d.escrever('Amo minha filha Briana')
     d.escrever('Deus é bom o tempo todo')
 
-    d.ler(123)
-
     #inspect(d, methods=True, private=True)
+    try:
+        d.ler('1235')
+    except Exception as e:
+        print(f'[red b] [ ERRO ] - {e} [/]')
+
+    #d.senha(14566)
+
 
 
 if __name__ == '__main__':

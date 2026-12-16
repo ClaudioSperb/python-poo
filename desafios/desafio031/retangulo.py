@@ -36,7 +36,7 @@ class Retangulo:
 
     @property
     def medidas(self):
-        return (f'Base -> {self._base}\n'
-                f'Altura -> {self._altura}\n'
+        return (f'Base -> {self.base}\n'
+                f'Altura -> {self.altura}\n'
                 f'Area = {self.area}')
 

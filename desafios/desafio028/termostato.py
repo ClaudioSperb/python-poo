@@ -28,6 +28,6 @@ class Termostato:
         else:
             self.__temperatura = valor
 
-
+    @property
     def ftemperatura(self):
         return f'[blue b]{self.__temperatura}ºC[/]'

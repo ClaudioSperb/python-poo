@@ -7,6 +7,9 @@ def main():
     a = Retangulo(3, 6)
     inspect(a, methods=True, private=True)
 
+    print(a.medidas)
+
+
 
 if __name__ == '__main__' :
     main()
