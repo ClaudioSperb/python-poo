@@ -9,12 +9,9 @@ def main():
 
     #inspect(d, methods=True, private=True)
     try:
-        d.ler('1235')
+        d.ler('123')
     except Exception as e:
-        print(f'[red b] [ ERRO ] - {e} [/]')
-
-    #d.senha(14566)
-
+        print(f'[red b] {e} [/]')
 
 
 if __name__ == '__main__':
