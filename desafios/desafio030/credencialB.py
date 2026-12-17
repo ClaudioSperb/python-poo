@@ -1,4 +1,5 @@
 from hashlib import sha256
+from rich import print
 
 class Credencial:
     def __init__(self):
@@ -16,4 +17,10 @@ class Credencial:
             raise ValueError('Senha incorreta')
 
     def validar(self, chave):
-        pass
+        usuario = sha256(chave.encode('utf-8')).hexdigest()
+        if usuario == self.__hash:
+            print(f"[green b] SENHA CONFERE [/]")
+            return True
+        else:
+            print(f"[red b] SENHA NÃO CONFERE [/]")
+            return False
