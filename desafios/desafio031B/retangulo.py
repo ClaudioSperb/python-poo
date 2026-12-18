@@ -28,7 +28,7 @@ class Retangulo:
         if not isinstance(valor, float) and not isinstance(valor, int):
             raise TypeError("O valor da altura deve ser um número")
         if valor < 0:
-            ValueError("Valor inválido para altura")
+            raise ValueError("Valor inválido para altura")
         else:
             self._altura = valor
 
