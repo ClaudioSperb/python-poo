@@ -3,6 +3,11 @@ class Retangulo:
         self._base = None
         self._altura = None
         self._area = None
+        '''
+        Foi criado o self.base e o self.altura apos a validação
+        esses são os parametros recebidos quando criado o objeto
+        direto pelo construtor
+        '''
         self.base = base
         self.altura = altura
 
@@ -34,6 +39,7 @@ class Retangulo:
 
     @property
     def area(self):
+        self._area = self._base * self._altura
         return self._area
 
     @area.setter
@@ -46,5 +52,16 @@ class Retangulo:
 
     @medidas.setter
     def medidas(self, valores = tuple):
-        pass
+        if not isinstance(valores, tuple):
+            raise TypeError("As medidas devem ser informadas dentro de um tupla")
+        if len(valores) != 2:
+            raise SyntaxError("Informe uma tupla com 2 valores numéricos")
+        if isinstance(valores[0], float) or isinstance(valores[0], int):
+            self.base = valores[0]
+        else:
+            raise  TypeError("A base deve ser um número")
+        if isinstance(valores[1], float) or isinstance(valores[1], int):
+            self.altura = valores[1]
+        else:
+            raise TypeError("A Altura deve ser um número")
 
